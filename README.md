@@ -1,6 +1,6 @@
 this is the readme.md for The AI_Agents repository
 
-This course is de3signed to lear about the Large Language Models (LLMs)
+#	This course is de3signed to lear about the Large Language Models (LLMs)
 
 	> LLM Core Concepts: Learn how generative pre-trained transformers (GPT) work, understand tokens and tokenization, and how temperature shapes model predictability. 
 
